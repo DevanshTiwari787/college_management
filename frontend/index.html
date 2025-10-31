@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>College Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>College Management</h1>
+  <div id="college-form">
+    <h2>Add College</h2>
+    <input type="text" id="name" placeholder="Name">
+    <input type="text" id="location" placeholder="Location">
+    <input type="number" id="year" placeholder="Established Year">
+    <input type="text" id="branches" placeholder="Branches (comma separated)">
+    <button onclick="addCollege()">Add</button>
+  </div>
+  <div id="filter">
+    <h2>Filter Colleges by Location</h2>
+    <input type="text" id="filter-location" placeholder="Location">
+    <button onclick="filterColleges()">Filter</button>
+  </div>
+  <div id="colleges-list">
+    <h2>Colleges</h2>
+    <ul id="colleges"></ul>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
